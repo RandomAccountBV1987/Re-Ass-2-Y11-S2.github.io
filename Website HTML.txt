@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Word and The World: How Paradoxes and Tensions of Globalisation Shape Spirituality</title>
+    <meta name="description" content="Exploring Christian meditation, St. Theresa of Avila's mission, globalization's impact, and Christianity and Buddhism for a global ethic">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#2c5aa0",
+                        secondary: "#4a5568",
+                        accent: "#e53e3e"
+                    },
+                    fontFamily: {
+                        'serif': ['Georgia', 'serif'],
+                        'sans': ['Arial', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <body style="background-color:AliceBlue;">
+
+</head>
+<body class="min-h-screen bg-gray-50 font-sans">
+    <!-- Header -->
+    <header class="bg-white shadow-lg">
+        <div class="container mx-auto px-4 py-6">
+            <h1 class="text-3xl md:text-4xl font-bold text-center text-primary font-serif">
+                The Word and The World: How Paradoxes & Tensions of Globalisation Shape Spirituality
+            </h1>
+            <p class="text-center text-secondary mt-2 text-lg">make a description thing here :)</p>
+        </div>
+    </header>
+    
+    <html>
+<head>
+<style>
+img {
+  display: block;
+  margin: auto;
+}
+</style>
+</head>
+<body>
+
+<img src="https://images.digistormhosting.com.au/eyJidWNrZXQiOiJkaWdpc3Rvcm0td2Vic2l0ZXMiLCJrZXkiOiJtY2MtYXUtYWN0LTEwMi1zdGFnaW5nXC9jb250ZW50XC9NYXJpc3QtQ3Jlc3QucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7ImZpdCI6Im91dHNpZGUiLCJwb3NpdGlvbiI6ImNlbnRlciIsIndpZHRoIjoxMjAwfSwicXVhbGl0eSI6ODUsInRvRm9ybWF0IjoicG5nIn19" alt="Marist" style="width:50%">
+</body>
+</html>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8">
+        <!-- Navigation Sections - Hidden when content is shown -->
+        <div id="navigation-sections" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+            <!-- Christian Meditation Section -->
+            <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 cursor-pointer" onclick="showContent('christian-meditation')">
+                <div class="p-6">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-4 mx-auto">
+                    <i class="fas fa-pray text-primary text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold text-center text-primary mb-3">How has Christian Meditation Influenced my Life?</h3>
+                <p class="text-secondary text-center">Finding time for God amongst the chaos of life.</p>
+            </div>
+        </div>
+
+        <!-- St. Theresa Section -->
+        <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 cursor-pointer" onclick="showContent('st-theresa')">
+            <div class="p-6">
+                <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mb-4 mx-auto">
+                <i class="fas fa-church text-primary text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-bold text-center text-primary mb-3">St. Benedict of Nursia's Prayerful Guidance</h3>
+                <p class="text-secondary text-center">A saint and pope who lived to pray.</p>
+            </div>
+        </div>
+
+        <!-- Globalization Section -->
+        <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 cursor-pointer" onclick="showContent('globalisation')">
+            <div class="p-6">
+                <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-4 mx-auto">
+                <i class="fas fa-globe text-primary text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-bold text-center text-primary mb-3">Globalisation's Impact on World Spirituality and Justice</h3>
+                <p class="text-secondary text-center">Spirituality in an increasingly interconnected world.</p>
+            </div>
+        </div>
+
+        <!-- Christianity & Buddhism Section -->
+        <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 cursor-pointer" onclick="showContent('christianity-buddhism')">
+            <div class="p-6">
+                <div class="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center mb-4 mx-auto">
+                <i class="fas fa-hands-helping text-primary text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-bold text-center text-primary mb-3">Christianity & Buddhism</h3>
+                <p class="text-secondary text-center">Their contributions towards a global ethic of compassion.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Content Display Area -->
+    <div id="content-area" class="hidden">
+        <!-- Content will be dynamically inserted here -->
+    </div>
+</main>
+
+<!-- Footer -->
+<footer class="bg-gray-800 text-white mt-12">
+    <div class="container mx-auto px-4 py-8">
+        <div class="text-center">
+            <p class="text-lg mb-4">"However many holy words you read, however many you speak, what good will they do if you do not act upon them?"&nbsp —The Buddha.</p>
+            <div class="border-t border-gray-600 pt-4">
+                <p>&copy; 2025 The Bulldog Corporation. All rights reserved.</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script>
+    // Content data with images
+    const contentData = {
+        "christian-meditation": {
+            "title": "How has Christian Meditation Influenced my Life?",
+            "image": "https://hallow.com/wp-content/uploads/2019/04/indian-yogi-yogi-madhav-727510-unsplash-1024x683.jpg",
+            "content": "Christian meditation has influenced my life in a positive, but minute way. It has brought me to the realisation that multiple ways to comfort myself exist in times of stress, which are more apparent in the current year of schooling. The in-class sessions provide time to focus on myself that would not normally be allocated; short escapism from the world. Since the sessions, I have warmed up to the idea of meditation, which I previously doubted and rejected. Overall, they have reduced some tension from my life, which is appreciated, although it has not been life-changing."
+        },
+        "st-theresa": {
+            "title": "How was St. Benedict of Nursia Guided by Prayer?",
+            "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnEHyxA5Wum-KRy70r7vQD9-n5kTDV59_ahQ&s",
+            "content": "St. Benedict of Nursia founded 12 communities for monks in Italy. He invented the meditative practice of <i>Lectio Divina</i>, reading and reflecting on scripture while meditating. He wrote the <i>Rule of Saint Benedict</i>, which provides periods for private and communal prayer for monks, as he himself was one of them. He wrote that God should be glorified in all things, or <i>ut in omnibus glorificetur Deus</i>. Since his monastic life revolved around prayer and meditation, prayer undoubtedly drove his outwardly loving and guiding demeanour—reported by Saint Gregory the Great—to teach the other monks in the monasteries he founded."
+        },
+        "globalisation": {
+            "title": "Globalisation's Impact on World Spirituality and Justice",
+            "image": "https://heraldmalaysia.s3.ap-southeast-1.amazonaws.com/uploads/news/2019/1/20370891321547209329.jpg",
+            "content": "Christian meditation’s spiritual needs are ever-increasingly differing from the needs of the rest of the world. The practice is centred strongly around Christ and his practices, relating them to his actions at the <i>Sermon on the Mount</i> or <i>Garden of Gethsemane</i>. The globalisation of the world, however, calls for secularised practices, transforming meditation away from a form of prayer and into a tool for calmness and reprieve. While beneficial to non-believers of Christ, to believers it diminishes the value of prayer, and is unjust towards them, in the religious sense. Profit is sought after by many companies seeking to capitalise on the practice, especially due to the globalised world where meditation is beneficial to many. Modern ‘mindfulness’ does not decrease stress, but rather lets people tackle more of it. The biggest meditation apps make upwards of $50 million USD per annum, by putting a price on spiritual practices that have been watered down for a secular society. This, in effect, makes meditators increasingly turn away from it, as they see the profit-chasing being a \“perversion of the practice’s purity\” (Patricio, 2018). These effects ultimately stem from globalisation’s secularism and focus on profit over spiritual depth, and effectively serve to weaken the Christian experience of meditation."
+        },
+        "christianity-buddhism": {
+            "title": "Christianity and Buddhism for a Global Ethic",
+            "image": "https://pastordawn.com/wp-content/uploads/2017/04/buddha-christ.jpg",
+            "content": "Shared ethics are necessary for survival and dignity in a globalised world with deep social, ecological and moral crises. A shared global ethic offers a pathway to peace and justice across nations, cultures and religions. Christianity contributes to this shared global ethic by encouraging people to do as much ‘good’ as possible, while refraining from doing any evil. This can be seen in commandments like \“thou shalt not kill.\” These guidelines are intended for ethical purposes, and people are rewarded with eternal life for their ethical, or good, practices. This is similar to Buddhism, where any action that may cause suffering to people is deemed as opposite to the ideology. Good actions are also rewarded with karma in the cycle of Samsara, ultimately resulting in Nirvana. This can contribute to a shared global ethic of tranquility and love, as anyone who follows these beliefs ideally rejects any wrongdoing, ergo reducing suffering and vitriol in the world, or immediate community. Unlike Christianity, however, Buddhism teaches that the unnecessary construct of good and evil creates suffering, and is not aligned with the Middle Way. Some things are advised against, but not considered absolute evil, like theft. Personal existence also does not exist in Buddhism, so \“You cannot love your neighbor as yourself if there is no neighbor and there is no self\” (Wayne, 2017). This means that in Buddhism, the goal is not to prioritise others, but to transcend suffering itself. However the aim may be, though, the end goal of a global ethic of compassion and justice provided by practising the two theologies is powerful and life-changing."
+        }
+    };
+
+    // Function to show content
+    function showContent(sectionId) {
+        const navigationSections = document.getElementById('navigation-sections');
+        const contentArea = document.getElementById('content-area');
+        const section = contentData[sectionId];
+        
+        if (section) {
+            // Hide navigation sections
+            navigationSections.classList.add('hidden');
+            
+            // Show content area with image and paragraph
+            contentArea.classList.remove('hidden');
+            contentArea.innerHTML = `
+                <div class="max-w-4xl mx-auto bg-white rounded-lg shadow-lg p-8">
+                    <button onclick="goBack()" class="mb-6 bg-primary text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors duration-300 inline-flex items-center">
+                <i class="fas fa-arrow-left mr-2"></i>Back to Main Menu
+            </button>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                <div>
+                    <img 
+                        src="${section.image}" 
+                        alt="${section.title}" 
+                        class="w-full h-auto rounded-lg shadow-md"
+                        loading="lazy"
+                    />
+                </div>
+                <div>
+                    <h2 class="text-3xl font-bold text-primary mb-6 font-serif">${section.title}</h2>
+                    <div class="prose prose-lg max-w-none">
+                        <p class="text-secondary leading-relaxed text-lg">${section.content}</p>
+                    </div>
+                </div>
+            </div>
+        `;
+        }
+    }
+
+    // Function to go back to main menu
+    function goBack() {
+        const navigationSections = document.getElementById('navigation-sections');
+        const contentArea = document.getElementById('content-area');
+        
+        // Show navigation sections
+        navigationSections.classList.remove('hidden');
+        
+        // Hide content area
+        contentArea.classList.add('hidden');
+        contentArea.innerHTML = '';
+    }
+
+    // Initialize page state
+    document.addEventListener('DOMContentLoaded', function() {
+        // Ensure navigation is visible and content area is hidden on load
+        const navigationSections = document.getElementById('navigation-sections');
+        const contentArea = document.getElementById('content-area');
+        
+        navigationSections.classList.remove('hidden');
+        contentArea.classList.add('hidden');
+    });
+</script>
+</body>
+</html>
